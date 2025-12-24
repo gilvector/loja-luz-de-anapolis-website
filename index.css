@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-blue-900: #0B1F33;
+    --color-red-800: #8B1E1E;
+    --color-white-100: #FFFFFF;
+    --color-gold-700: #C9A44C;
+    --color-green-800: #1F3A2E;
+  }
+  
+  body {
+    scroll-behavior: smooth;
+    transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer components {
+  .reading-surface {
+    background-color: var(--color-white-100);
+    color: var(--color-blue-900);
+  }
+  
+  .dark .reading-surface {
+    background-color: rgba(11, 31, 51, 0.6);
+    color: var(--color-white-100);
+    border: 1px solid rgba(201, 164, 76, 0.2);
+  }
+  
+  .structural-bg {
+    background-color: var(--color-blue-900);
+    color: var(--color-white-100);
+  }
+}
